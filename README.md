@@ -60,10 +60,10 @@ Power Query was used to prepare the dataset before building the report.
 
 The preparation process included:
 - Reviewing the dataset.
-- Checking data quality.
-- Applying the data-cleaning steps used in the project.
-- Reviewing column data types.
-- Removing the `YearsWithCurrManager` column as part of the tutorial-based transformation process.
+- Reviewing the dataset and its columns.
+- Checking data quality and missing values.
+- Removing the YearsWithCurrManager column as part of the data-cleaning process.
+- Proceeding with KPI creation and dashboard development using the remaining columns.
 
 ## DAX and Calculations
 
